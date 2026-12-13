@@ -3,15 +3,15 @@
   <img src="./assets/profile-hero.svg" width="100%" alt="givingwu — Make complexity useful. AI workflows, frontend systems, and native tools.">
 </picture>
 
-# 👋 I build tools that remove friction.
+# 👋 I’m the first user of the tools I build.
 
-**My edge: connecting AI workflows, reusable frontend architecture, and native product delivery.**
+I build tools to **bring ideas to life**, **automate repetitive work**, and **test my assumptions**.
 
-From code review automation to chat SDKs and macOS utilities, I turn recurring problems into tools others can adapt and use.
+Most projects start with a problem I keep running into. I use the tool in my own work, refine it as I go, and turn the ones I keep reaching for into products others can use.
 
-## 🛠️ What I bring
+## 🛠️ Selected projects
 
-| Capability | Work you can inspect |
+| What I do | How I’ve applied it |
 | :--- | :--- |
 | **⚡ Automate workflows** | [ai-code-reviewer](https://github.com/givingwu/ai-code-reviewer) — A Dify/GitLab review workflow extended with frontend standards, webhooks, and bot notifications. Builds on [zgldh's upstream project](https://github.com/zgldh/dify-gitlab-mr-reviewer). |
 | **🧩 Design for reuse** | [bifrost-chat](https://github.com/givingwu/bifrost-chat) — A React + TypeScript chat SDK with dependency injection, composable UI, and separate server/client state. [Explore the components ↗](https://givingwu.github.io/bifrost-chat/) |
@@ -19,4 +19,6 @@ From code review automation to chat SDKs and macOS utilities, I turn recurring p
 
 ## 🤝 Let's build something useful
 
-Let's connect over **new ideas, useful tools, and interesting problems**. **[💬 Connect on X ↗](https://x.com/giving_wu)** · [✍️ Read my blog](https://givingwu.github.io/) · [💻 Browse all repositories](https://github.com/givingwu?tab=repositories)
+What’s a problem you keep running into that you’d love a tool for?
+
+**[💬 Connect on X ↗](https://x.com/giving_wu)** · [✍️ Read my blog](https://givingwu.github.io/) · [💻 Browse all repositories](https://github.com/givingwu?tab=repositories)
