@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/profile-hero-mobile.svg">
-  <img src="./assets/profile-hero.svg" width="100%" alt="givingwu — Make complexity useful. AI workflows, frontend systems, and native tools.">
+  <img src="./assets/profile-hero.svg" width="100%" alt="givingwu — Built for myself. Shared with you. I turn tools I use every day into products others can use. Create, automate, validate.">
 </picture>
 
 # 👋 I’m the first user of the tools I build.
